@@ -1,0 +1,19 @@
+[project]
+name = "notebox"
+version = "1.0.0"
+description = "A clean and efficient private web application for personal note-taking."
+authors = [
+    { name = "Zachary", email = "zachary@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Framework :: Django",
+]
+
+[tool.setuptools]
+packages = ["notes", "notekeeper"]
+
+[scripts]
+start = "python note_engine.py runserver"
